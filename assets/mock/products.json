@@ -1,0 +1,65 @@
+{
+    "categories": [
+      { "id": 1, "title": "Букеты", "image": "assets/icons/category.svg" },
+      { "id": 2, "title": "Подарки", "image": "assets/icons/category.svg" },
+      { "id": 3, "title": "Открытки", "image": "assets/icons/category.svg" },
+      { "id": 4, "title": "Съедобные букеты", "image": "assets/icons/category.svg" }
+    ],
+    "products": [
+      {
+        "id": 1,
+        "title": "Подсолнух",
+        "category": "Цветок",
+        "description": "Яркий подсолнух с душой",
+        "size": { "height": 50 },
+        "price": 180,
+        "images": ["assets/img/zakat.jpg"],
+        "isNew": true,
+        "isPopular": false
+      },
+      {
+        "id": 2,
+        "title": "Летняя улыбка",
+        "category": "Композиция",
+        "description": "Композиция в крафтовой сумочке",
+        "size": { "height": 35, "width": 25 },
+        "price": 3240,
+        "images": ["assets/img/zakat.jpg"],
+        "isNew": true,
+        "isPopular": false
+      },
+      {
+        "id": 3,
+        "title": "Аромат зимы",
+        "category": "Композиция",
+        "description": "Композиция в крафтовой сумочке",
+        "size": { "height": 40, "width": 30 },
+        "price": 12500,
+        "images": ["assets/img/zakat.jpg"],
+        "isNew": false,
+        "isPopular": true
+      },
+      {
+        "id": 4,
+        "title": "Нежность маминых рук",
+        "category": "Букет",
+        "description": "Букет из свежих роз и альстромерий",
+        "size": { "height": 50, "width": 35 },
+        "price": 5000,
+        "images": ["assets/img/zakat.jpg"],
+        "isNew": true,
+        "isPopular": false
+      },
+      {
+        "id": 5,
+        "title": "Закат",
+        "category": "Шляпная коробка",
+        "description": "Композиция в коробке с розами и хризантемами",
+        "size": { "height": 40, "width": 30 },
+        "price": 4500,
+        "images": ["assets/img/zakat.jpg"],
+        "isNew": false,
+        "isPopular": true
+      }
+    ]
+  }

@@ -1,0 +1,36 @@
+name: ameli_v2
+description: A new Flutter project.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: '^3.9.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10+1
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+  
+
+dev_dependencies:
+  flutter_native_splash: ^2.4.1
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/img/
+    - assets/icons/
+    - assets/mock/products.json
+
+flutter_native_splash:
+  color: "#071E23"          # фон как в твоём макете (тёмный)
+  image: assets/img/amelia_logo.png
+  android_12:
+    color: "#071E23"
+    image: assets/img/amelia_logo.png
+  ios: true
+  web: true
